@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "name": "ismail",
+      "username": "mismail",
+      "email": "ismail@gmail.com",
+      "phone": "1234564894614",
+      "id": 13
+    },
+    {
+      "name": "safia",
+      "username": "safiamuzfr",
+      "email": "safiamuzfr@gmail.com",
+      "phone": "03211",
+      "id": 17
+    },
+    {
+      "name": "sonia",
+      "username": "msonia123",
+      "email": "msonia123@gmail.com",
+      "phone": "123456789",
+      "id": 19
+    },
+    {
+      "name": "maryam",
+      "username": "maryamsh",
+      "email": "maryamsh@gmail.com",
+      "phone": "9876543",
+      "id": 20
+    },
+    {
+      "name": "jsdfkjadfks",
+      "username": "kfjkjsdk",
+      "email": "kfkjsdf",
+      "phone": "jsdfjlsfjkdfs",
+      "id": 21
+    },
+    {
+      "name": "jsdfkjadfks",
+      "username": "kfjkjsdk",
+      "email": "kfkjsdf",
+      "phone": "78976968585",
+      "id": 22
+    }
+  ]
+}
